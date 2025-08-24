@@ -1,0 +1,39 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+.idea/
+.vscode/
+*.code-workspace
+
+# PHP / Composer
+vendor/
+composer.lock
+
+# SQLite DB
+menu.db
+*.sqlite
+*.sqlite3
+
+# Uploads and images (but keep default assets)
+uploads/
+!images/default-item.webp
+
+# Cache / session
+cache/
+*.cache
+*.session
+
+# Node / frontend (if you later add build tooling)
+node_modules/
+dist/
+build/
+
+# Docker artifacts
+*.pid
+*.seed
+*.pid.lock
